@@ -16,7 +16,12 @@ Complete [ITBA2001](https://github.com/NAIT-ITBA2001) and [ITBA2505](https://git
 flowchart TD
     ITBA2001["ITBA2001"] --> course["ITBA2006<br/>Process Analysis"]
     ITBA2505["ITBA2505"] --> course
+    course --> ITBA3060["ITBA3060"]
 ```
+
+## Courses that require ITBA2006
+
+- [ITBA3060 · IT Business Analysis Capstone](https://github.com/NAIT-ITBA3060)
 
 ## ITBA links
 
